@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Sistema de Comunicación del Adeptus Administratum</string>
+    <string name="btn_presentacion">Ir a presentación</string>
+
+    <!-- Textos de la pantalla de Presentación -->
+    <string name="presentacion_titulo">Mi Ficha de Empleado del Administratum Imperial</string>
+    <string name="presentacion_texto">Bienvenido empleado nº 7213684.48. Tiene 643 billones de tareas pendientes.
+    \n\nProceda con premura por la gracias del Dios Emperador.</string>
+    <string name="btn_ir_formulario">Ir al formulario</string>
+
+    <!-- Textos del formulario -->
+    <string name="form_asunto_hint">Asunto</string>
+    <string name="form_email_hint">Email</string>
+    <string name="form_mensaje_hint">Mensaje</string>
+    <string name="form_btn_enviar">Enviar</string>
+
+</resources>

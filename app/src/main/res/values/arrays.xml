@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="destinatarios_nombres">
+        <item>AdeptusTitanicus</item>
+        <item>AdeptusAstartes</item>
+        <item>AdeptusAdministratum</item>
+        <item>AdeptusMechanicum</item>
+    </string-array>
+
+    <!-- Email real que usaremos al enviar -->
+    <string-array name="destinatarios_emails">
+        <item>AdeptusTitanicus@Terra.com</item>
+        <item>AdeptusAstartes@Terra.com</item>
+        <item>AdeptusAdministratum@Terra.com</item>
+        <item>AdeptusMechanicum@Marte.com</item>
+    </string-array>
+
+    <string-array name="mensajes_footer">
+        <item>El Emperador Protege.</item>
+        <item>El Administratum siempre vigila.</item>
+        <item>La burocracia es devoción.</item>
+        <item>El deber no entiende de descanso.</item>
+        <item>Mata al mutante</item>
+        <item>Quema al hereje</item>
+        <item>Purga al impuro</item>
+        <item>Comunica a tu supervisor si tu compañero tiene comportamientos herejes </item>
+    </string-array>
+
+</resources>

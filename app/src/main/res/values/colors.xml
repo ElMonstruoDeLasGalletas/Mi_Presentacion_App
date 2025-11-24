@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="icon_background_color">#EAEAEA</color>
+    <color name="color_fondo_boton">#698599</color>
+    <color name="color_negro_oliva">#363732</color>
+    <color name="color_rojo_bonito">#B33951</color>
+    <color name="color_rojo_bonito_2">#A4243B</color>
+</resources>
